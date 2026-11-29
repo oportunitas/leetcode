@@ -1,0 +1,9 @@
+input:
+[19,18,18,18,91]
+output:
+18
+
+input:
+[7]
+output:
+-1

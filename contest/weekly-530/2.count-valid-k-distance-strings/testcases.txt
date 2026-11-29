@@ -1,0 +1,11 @@
+input:
+3
+1
+output:
+16250
+
+input:
+3
+2
+output:
+16900
